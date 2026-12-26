@@ -3,7 +3,7 @@ package apotek
 import "errors"
 
 type ObatTablet struct {
-	produk       *Produk
+	*Produk
 	dosis        string
 	jumlahTablet int
 }
@@ -20,14 +20,14 @@ func NewObatTablet(produk *Produk, dosis string, jumlahTablet int) (*ObatTablet,
 	}
 
 	return &ObatTablet{
-		produk:       produk,
+		Produk:       produk,
 		dosis:        dosis,
 		jumlahTablet: jumlahTablet,
 	}, nil
 }
 
-func (o *ObatTablet) Produk() *Produk {
-	return o.produk
+func (o *ObatTablet) ProdukData() *Produk {
+	return o.Produk
 }
 
 func (o *ObatTablet) Dosis() string {

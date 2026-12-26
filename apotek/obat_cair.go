@@ -26,7 +26,7 @@ func NewObatCair(produk *Produk, volume int, satuan string) (*ObatCair, error) {
 	}, nil
 }
 
-func (o *ObatCair) Produk() *Produk {
+func (o *ObatCair) ProdukData() *Produk {
 	return o.produk
 }
 
